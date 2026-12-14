@@ -26,6 +26,9 @@ jobs:
 
       - name: Build Debug APK
         run: |
+          if [ -f "MaliFrameGen-Android.zip" ]; then
+            unzip -o MaliFrameGen-Android.zip
+          fi
           if [ -f "MaliFrameGen-Android/settings.gradle.kts" ]; then
             cd MaliFrameGen-Android
           fi
